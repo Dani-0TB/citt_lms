@@ -4,14 +4,13 @@ namespace citt_lms.Controllers.Api;
 
 [Route("api/[controller]")]
 [ApiController]
-public class TallerControler: ControllerBase
+public class TallerController: ControllerBase
 {
     [HttpGet]
     public IActionResult Talleres ()
 
     {
-        Object obj = new { Key=1, Name="Dani"};
-        return Ok(obj);
+        return Ok();
     }
 
     [HttpGet("{id}")]

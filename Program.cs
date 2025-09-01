@@ -65,13 +65,13 @@ void Configure() {
     builder.Services.AddControllers();
     // Add Swagger Documentarion
     builder.Services.AddEndpointsApiExplorer();
-    builder.Services.AddSwaggerGen(/*options => 
+    builder.Services.AddSwaggerGen(options => 
     {
-        // options.SwaggerDoc("v1", new OpenApiInfo
-        // {
-        //     Title = "CITT_WORKSHOP API",
-        //     Description = "API for CITT WORKSHOP platform",
-        //     Version = "v1"
-        // });
-    }*/);
+        options.SwaggerDoc("v1", new OpenApiInfo
+        {
+            Title = "CITT_WORKSHOP API",
+            Description = "API for CITT WORKSHOP platform",
+            Version = "v0.1.0"
+        });
+    });
 }

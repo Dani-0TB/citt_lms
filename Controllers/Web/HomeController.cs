@@ -18,6 +18,6 @@ public class HomeController : Controller
     [HttpGet, Route("api/version")]
     public IActionResult Version()
     {
-        return Ok("1.1.1");
+        return Ok("0.1.0");
     }
 }
